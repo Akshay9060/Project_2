@@ -1,0 +1,404 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Second Thread — Donation &amp; Reuse Platform</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;0,9..144,700;1,9..144,500&family=Inter:wght@400;500;600;700&family=IBM+Plex+Mono:wght@500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="topbar">
+  <div class="topbar-inner">
+    <button class="brand" data-goto="landing" aria-label="Go to home">
+      <span class="brand-mark" aria-hidden="true"></span>
+      <span class="brand-name">Second Thread</span>
+    </button>
+
+    <nav class="topnav" id="topnav">
+      <button class="navlink" data-goto="landing">Home</button>
+      <button class="navlink" data-goto="landing" data-anchor="how-it-works">How it works</button>
+    </nav>
+
+    <div class="topbar-actions" id="topbarActions">
+      <button class="btn btn-ghost" data-goto="auth" data-tab="login">Log in</button>
+      <button class="btn btn-primary" data-goto="auth" data-tab="register">Get started</button>
+    </div>
+  </div>
+</header>
+
+<main id="app">
+
+  <!-- ===================== LANDING ===================== -->
+  <section class="view active" id="view-landing">
+
+    <section class="hero">
+      <div class="hero-inner">
+        <p class="eyebrow">Donate clothes &amp; household items · doorstep pickup</p>
+        <h1 class="hero-title">Every item deserves<br>a second thread.</h1>
+        <p class="hero-sub">Second Thread connects your unused clothes and household items with verified NGOs, orphanages and families who need them — with doorstep collection and full tracking from your door to theirs.</p>
+        <div class="hero-ctas">
+          <button class="btn btn-primary btn-lg" data-goto="auth" data-tab="register" data-role="donor">Donate items</button>
+          <button class="btn btn-outline btn-lg" data-goto="auth" data-tab="register" data-role="ngo">Register your NGO</button>
+        </div>
+      </div>
+
+      <!-- signature element: the journey thread -->
+      <div class="journey" id="how-it-works">
+        <p class="journey-label">The journey of one donation</p>
+        <div class="thread">
+          <div class="thread-line" aria-hidden="true"></div>
+          <div class="tag-node">
+            <span class="tag-chip">01</span>
+            <h3>List it</h3>
+            <p>Snap a description of clothes or household items you no longer need.</p>
+          </div>
+          <div class="tag-node">
+            <span class="tag-chip">02</span>
+            <h3>Choose &amp; schedule</h3>
+            <p>Pick a verified NGO or beneficiary and book a doorstep pickup slot.</p>
+          </div>
+          <div class="tag-node">
+            <span class="tag-chip">03</span>
+            <h3>Collected</h3>
+            <p>A volunteer collects the item and marks it received — you get notified.</p>
+          </div>
+          <div class="tag-node">
+            <span class="tag-chip">04</span>
+            <h3>Second life</h3>
+            <p>The NGO distributes it to a family or individual, and the loop is logged.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section-block">
+      <p class="section-eyebrow">The problem</p>
+      <h2 class="section-title">Good intentions rarely find a doorstep.</h2>
+      <div class="grid-4">
+        <div class="info-card">
+          <span class="tag-chip tag-chip--outline">✕</span>
+          <h3>No verified channel</h3>
+          <p>Donors don't know which NGOs are genuine or currently accepting items.</p>
+        </div>
+        <div class="info-card">
+          <span class="tag-chip tag-chip--outline">✕</span>
+          <h3>Collection is hard</h3>
+          <p>Coordinating a pickup time and address by phone or word of mouth rarely works.</p>
+        </div>
+        <div class="info-card">
+          <span class="tag-chip tag-chip--outline">✕</span>
+          <h3>No visibility</h3>
+          <p>Donors never learn if an item reached anyone, or who it helped.</p>
+        </div>
+        <div class="info-card">
+          <span class="tag-chip tag-chip--outline">✕</span>
+          <h3>Manual tracking</h3>
+          <p>NGOs juggle donations on paper or scattered chats, with no reporting.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section-block section-block--alt">
+      <p class="section-eyebrow">What you can do here</p>
+      <h2 class="section-title">One platform, three roles.</h2>
+      <div class="grid-3">
+        <div class="role-card">
+          <span class="role-tag">Donor</span>
+          <h3>List, schedule, track</h3>
+          <ul>
+            <li>Create a donor profile</li>
+            <li>List clothes &amp; household items</li>
+            <li>Schedule a doorstep collection</li>
+            <li>Track status through to delivery</li>
+            <li>View your donation history</li>
+          </ul>
+        </div>
+        <div class="role-card">
+          <span class="role-tag">NGO / Beneficiary</span>
+          <h3>Accept, collect, distribute</h3>
+          <ul>
+            <li>Register and get verified</li>
+            <li>Receive incoming donation requests</li>
+            <li>Accept and schedule collection</li>
+            <li>Update items received &amp; distributed</li>
+          </ul>
+        </div>
+        <div class="role-card">
+          <span class="role-tag">Admin</span>
+          <h3>Verify, monitor, report</h3>
+          <ul>
+            <li>Verify NGOs &amp; beneficiaries</li>
+            <li>Monitor all donations and collections</li>
+            <li>Manage item categories</li>
+            <li>Track KPIs and resolve complaints</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <footer class="site-footer">
+      <p>Second Thread — a web-based donation &amp; reuse platform.</p>
+      <button class="link-quiet" data-goto="auth" data-tab="login" data-role="admin">Admin sign-in</button>
+    </footer>
+  </section>
+
+  <!-- ===================== AUTH ===================== -->
+  <section class="view" id="view-auth">
+    <div class="auth-wrap">
+      <div class="auth-card">
+        <div class="tabs" role="tablist">
+          <button class="tab active" data-authtab="login" role="tab">Log in</button>
+          <button class="tab" data-authtab="register" role="tab">Register</button>
+        </div>
+
+        <!-- LOGIN -->
+        <form id="loginForm" class="auth-form active" data-authpanel="login">
+          <label class="field">
+            <span>Email</span>
+            <input type="email" id="loginEmail" required placeholder="you@example.com">
+          </label>
+          <label class="field">
+            <span>Password</span>
+            <input type="password" id="loginPassword" required placeholder="••••••••">
+          </label>
+          <p class="field-error" id="loginError"></p>
+          <button class="btn btn-primary btn-block" type="submit">Log in</button>
+          <p class="auth-hint">Demo admin — admin@secondthread.org / admin123</p>
+        </form>
+
+        <!-- REGISTER -->
+        <form id="registerForm" class="auth-form" data-authpanel="register">
+          <label class="field">
+            <span>I am registering as</span>
+            <div class="role-toggle">
+              <button type="button" class="role-opt active" data-regrole="donor">Donor</button>
+              <button type="button" class="role-opt" data-regrole="ngo">NGO / Beneficiary</button>
+            </div>
+          </label>
+          <label class="field">
+            <span id="regNameLabel">Full name</span>
+            <input type="text" id="regName" required placeholder="Anita Sharma">
+          </label>
+          <label class="field" id="regOrgTypeWrap" style="display:none;">
+            <span>Organisation type</span>
+            <select id="regOrgType">
+              <option>NGO</option>
+              <option>Orphanage</option>
+              <option>Shelter</option>
+              <option>Community group</option>
+            </select>
+          </label>
+          <label class="field">
+            <span>Email</span>
+            <input type="email" id="regEmail" required placeholder="you@example.com">
+          </label>
+          <label class="field">
+            <span>Phone</span>
+            <input type="tel" id="regPhone" required placeholder="98765 43210">
+          </label>
+          <label class="field">
+            <span>City</span>
+            <input type="text" id="regCity" required placeholder="Purnia">
+          </label>
+          <label class="field">
+            <span>Password</span>
+            <input type="password" id="regPassword" required placeholder="Create a password">
+          </label>
+          <p class="field-error" id="registerError"></p>
+          <button class="btn btn-primary btn-block" type="submit">Create account</button>
+          <p class="auth-hint" id="ngoNotice" style="display:none;">New NGO accounts start as <em>pending verification</em> — an admin will review your organisation before donors can select you.</p>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== DONOR DASHBOARD ===================== -->
+  <section class="view" id="view-donor">
+    <div class="dash">
+      <aside class="dash-side">
+        <p class="dash-role">Donor</p>
+        <h2 class="dash-name" id="donorNameLabel">—</h2>
+        <nav class="dash-nav">
+          <button class="dashlink active" data-donortab="overview">Overview</button>
+          <button class="dashlink" data-donortab="list">List an item</button>
+          <button class="dashlink" data-donortab="find">Find NGOs &amp; schedule</button>
+          <button class="dashlink" data-donortab="mine">My donations</button>
+          <button class="dashlink" data-donortab="profile">Profile</button>
+        </nav>
+        <button class="btn btn-ghost btn-block" data-action="logout">Log out</button>
+      </aside>
+
+      <div class="dash-main">
+
+        <div class="dashpanel active" data-donorpanel="overview">
+          <h1 class="panel-title">Welcome back<span id="donorWelcomeName"></span>.</h1>
+          <div class="stat-row" id="donorStats"></div>
+          <h3 class="panel-sub">Recent activity</h3>
+          <div class="table-wrap"><table class="data-table" id="donorRecentTable"></table></div>
+        </div>
+
+        <div class="dashpanel" data-donorpanel="list">
+          <h1 class="panel-title">List an item for donation</h1>
+          <form id="listItemForm" class="card-form">
+            <div class="form-row">
+              <label class="field">
+                <span>Category</span>
+                <select id="itemCategory"></select>
+              </label>
+              <label class="field">
+                <span>Quantity</span>
+                <input type="number" id="itemQuantity" min="1" value="1" required>
+              </label>
+            </div>
+            <label class="field">
+              <span>Description</span>
+              <textarea id="itemDescription" rows="3" required placeholder="e.g. 3 winter jackets, size M-L, gently used"></textarea>
+            </label>
+            <button class="btn btn-primary" type="submit">Add to my items</button>
+          </form>
+          <h3 class="panel-sub">Unassigned items</h3>
+          <div class="table-wrap"><table class="data-table" id="unassignedItemsTable"></table></div>
+        </div>
+
+        <div class="dashpanel" data-donorpanel="find">
+          <h1 class="panel-title">Find a verified NGO &amp; schedule pickup</h1>
+          <div class="ngo-grid" id="ngoBrowseGrid"></div>
+        </div>
+
+        <div class="dashpanel" data-donorpanel="mine">
+          <h1 class="panel-title">My donations</h1>
+          <div class="table-wrap"><table class="data-table" id="donorDonationsTable"></table></div>
+        </div>
+
+        <div class="dashpanel" data-donorpanel="profile">
+          <h1 class="panel-title">Your profile</h1>
+          <form id="donorProfileForm" class="card-form">
+            <div class="form-row">
+              <label class="field"><span>Full name</span><input type="text" id="pfName"></label>
+              <label class="field"><span>Phone</span><input type="tel" id="pfPhone"></label>
+            </div>
+            <div class="form-row">
+              <label class="field"><span>Email</span><input type="email" id="pfEmail" disabled></label>
+              <label class="field"><span>City</span><input type="text" id="pfCity"></label>
+            </div>
+            <label class="field"><span>Default pickup address</span><textarea id="pfAddress" rows="2"></textarea></label>
+            <button class="btn btn-primary" type="submit">Save profile</button>
+          </form>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== NGO DASHBOARD ===================== -->
+  <section class="view" id="view-ngo">
+    <div class="dash">
+      <aside class="dash-side">
+        <p class="dash-role">NGO / Beneficiary</p>
+        <h2 class="dash-name" id="ngoNameLabel">—</h2>
+        <span class="verify-badge" id="ngoVerifyBadge">—</span>
+        <nav class="dash-nav">
+          <button class="dashlink active" data-ngotab="overview">Overview</button>
+          <button class="dashlink" data-ngotab="requests">Incoming requests</button>
+          <button class="dashlink" data-ngotab="collections">My collections</button>
+          <button class="dashlink" data-ngotab="profile">Organisation profile</button>
+        </nav>
+        <button class="btn btn-ghost btn-block" data-action="logout">Log out</button>
+      </aside>
+
+      <div class="dash-main">
+        <div class="dashpanel active" data-ngopanel="overview">
+          <h1 class="panel-title">Overview</h1>
+          <div class="stat-row" id="ngoStats"></div>
+        </div>
+
+        <div class="dashpanel" data-ngopanel="requests">
+          <h1 class="panel-title">Incoming requests</h1>
+          <div class="table-wrap"><table class="data-table" id="ngoRequestsTable"></table></div>
+        </div>
+
+        <div class="dashpanel" data-ngopanel="collections">
+          <h1 class="panel-title">My collections</h1>
+          <div class="table-wrap"><table class="data-table" id="ngoCollectionsTable"></table></div>
+        </div>
+
+        <div class="dashpanel" data-ngopanel="profile">
+          <h1 class="panel-title">Organisation profile</h1>
+          <form id="ngoProfileForm" class="card-form">
+            <div class="form-row">
+              <label class="field"><span>Organisation name</span><input type="text" id="npName"></label>
+              <label class="field"><span>Type</span>
+                <select id="npType"><option>NGO</option><option>Orphanage</option><option>Shelter</option><option>Community group</option></select>
+              </label>
+            </div>
+            <div class="form-row">
+              <label class="field"><span>Contact phone</span><input type="tel" id="npPhone"></label>
+              <label class="field"><span>City</span><input type="text" id="npCity"></label>
+            </div>
+            <label class="field"><span>About / what you accept</span><textarea id="npAbout" rows="3"></textarea></label>
+            <button class="btn btn-primary" type="submit">Save organisation profile</button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== ADMIN DASHBOARD ===================== -->
+  <section class="view" id="view-admin">
+    <div class="dash">
+      <aside class="dash-side">
+        <p class="dash-role">Admin</p>
+        <h2 class="dash-name">Control centre</h2>
+        <nav class="dash-nav">
+          <button class="dashlink active" data-admintab="overview">KPIs</button>
+          <button class="dashlink" data-admintab="verify">Verify NGOs</button>
+          <button class="dashlink" data-admintab="donations">All donations</button>
+          <button class="dashlink" data-admintab="categories">Categories</button>
+          <button class="dashlink" data-admintab="complaints">Complaints</button>
+        </nav>
+        <button class="btn btn-ghost btn-block" data-action="logout">Log out</button>
+      </aside>
+
+      <div class="dash-main">
+        <div class="dashpanel active" data-adminpanel="overview">
+          <h1 class="panel-title">Platform KPIs</h1>
+          <div class="stat-row" id="adminStats"></div>
+        </div>
+
+        <div class="dashpanel" data-adminpanel="verify">
+          <h1 class="panel-title">Verify NGOs &amp; beneficiaries</h1>
+          <div class="table-wrap"><table class="data-table" id="adminNgoTable"></table></div>
+        </div>
+
+        <div class="dashpanel" data-adminpanel="donations">
+          <h1 class="panel-title">All donations &amp; collections</h1>
+          <div class="table-wrap"><table class="data-table" id="adminDonationsTable"></table></div>
+        </div>
+
+        <div class="dashpanel" data-adminpanel="categories">
+          <h1 class="panel-title">Manage item categories</h1>
+          <form id="addCategoryForm" class="inline-form">
+            <input type="text" id="newCategoryInput" placeholder="e.g. School supplies" required>
+            <button class="btn btn-primary" type="submit">Add category</button>
+          </form>
+          <div class="chip-row" id="categoryChips"></div>
+        </div>
+
+        <div class="dashpanel" data-adminpanel="complaints">
+          <h1 class="panel-title">Disputes &amp; complaints</h1>
+          <div class="table-wrap"><table class="data-table" id="adminComplaintsTable"></table></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<div id="toastHost" class="toast-host" aria-live="polite"></div>
+
+<script src="app.js"></script>
+</body>
+</html>
